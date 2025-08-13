@@ -1,0 +1,15 @@
+5. What is the DOCTYPE Declaration in HTML?
+Answer:
+The DOCTYPE declaration (<!DOCTYPE>) is a special instruction that tells the web browser what version of HTML the document is written in. It helps the browser render the page correctly according to the rules and specifications of the corresponding HTML version.
+
+Purpose of DOCTYPE Declaration:
+Specifies the HTML Version: It informs the browser which version of HTML the document uses (e.g., HTML5, HTML 4.01).
+
+Enables Quirks Mode or Standards Mode: It ensures the browser interprets the code in "standards mode" (the default mode for modern browsers) rather than "quirks mode" (a backward-compatible mode for older browsers).
+
+Helps in Rendering: Ensures the browser interprets and displays the page as intended, following modern web standards.
+
+Syntax of DOCTYPE Declaration:
+In modern HTML5, the DOCTYPE declaration is very simple:
+
+<!DOCTYPE html>

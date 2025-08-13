@@ -1,0 +1,59 @@
+Write a short note on Tag and element with an example.
+Answer:
+
+Tag:
+A tag in HTML is a keyword (enclosed within angle brackets < >) that tells the browser to create or format a specific part of the webpage. Tags are the building blocks of HTML.
+
+Opening tag: Marks the beginning of an element. Example: <h1>
+
+Closing tag: Marks the end of an element. Example: </h1>
+
+Some tags, like <img>, are self-closing and don't require a closing tag.
+
+Element:
+An element is a complete structure in HTML that consists of a start tag, content, and a closing tag. An element defines the content and behavior of a part of the webpage.
+
+Example of an element: <h1>Welcome to My Website</h1>
+
+In this example:
+
+<h1> is the opening tag.
+
+Welcome to My Website is the content of the element.
+
+</h1> is the closing tag.
+
+Example:
+
+<p>This is a paragraph.</p>
+Tag: <p> (opening tag), </p> (closing tag)
+
+Element: <p>This is a paragraph.</p>
+
+In this case:
+
+The tag is the markup used to define the element.
+
+The element is the complete structure: the opening tag <p>, the content "This is a paragraph.", and the closing tag </p>.
+
+In Short:
+A tag is just the markup (e.g., <h1>, <p>).
+
+An element is the full structure that includes both the start and end tags along with any content inside them (e.g., <h1>Content</h1>).
+
+example:
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sample Page</title>
+</head>
+<body>
+    <h1>This is a Heading</h1> <!-- Heading element -->
+    <p>This is a paragraph.</p>    <!-- Paragraph element -->
+</body>
+</html>
+
+Explanation:
+
+<h1>This is a Heading</h1> is a heading element with tags <h1> and </h1>.
+<p>This is a paragraph.</p> is a paragraph element with tags <p> and </p>.
